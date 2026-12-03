@@ -1,0 +1,30 @@
+{
+  "site": "umalaspilates",
+  "originalUrl": "https://umalaspilates.com/",
+  "originalDomain": "umalaspilates.com",
+  "siteType": "single-page",
+  "industry": "pilates-studio",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Jost", "allowed": ["Jost"], "maxFamilies": 1 },
+  "colours": { "brand": ["#4C5A47", "#F8F5F0"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 56,
+    "maxSectionPaddingPx": 64,
+    "maxFooterVh": 0.3,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "subtle", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#62 Asymmetric Grid", "#66 One-Page Scrolling"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "notes": ["All inter-section gaps are zero; internal padding supplies the rhythm.", "Desktop frames fit one screen; mobile sections use natural height."]
+}

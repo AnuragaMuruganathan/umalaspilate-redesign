@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-03",
+  "title": "Design System: Umalas Pilates",
+  "extensions": {
+    "colorMeta": {
+      "primary": { "role": "primary", "displayName": "Studio Sage", "canonical": "#4c5a47", "tonalRamp": ["#252d23", "#354032", "#3f4c3b", "#4c5a47", "#62735c", "#a7b3a2", "#dce3da", "#f0f3ef"] },
+      "neutral-bg": { "role": "neutral", "displayName": "Warm Linen", "canonical": "#f8f5f0", "tonalRamp": ["#293027", "#454b42", "#5b6359", "#a5a69f", "#d4d1ca", "#e8e4dd", "#f0f3ef", "#f8f5f0"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero statement only." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles." },
+      "body": { "displayName": "Body", "purpose": "Short readable interface copy." }
+    },
+    "shadows": [],
+    "motion": [
+      { "name": "ease-standard", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Short entrance and state transitions using transform and opacity." }
+    ],
+    "breakpoints": [
+      { "name": "mobile", "value": "700px" },
+      { "name": "desktop-frame", "value": "1024px with 640px minimum height" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button", "kind": "button", "refersTo": "button-primary", "description": "Main booking action on light surfaces.",
+      "html": "<button class=\"ds-btn-primary\">Book a class <svg viewBox=\"0 0 24 24\" width=\"18\" aria-hidden=\"true\"><path d=\"M7 17 17 7M7 7h10v10\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.6\"/></svg></button>",
+      "css": ".ds-btn-primary{min-height:48px;padding:12px 20px;border:1px solid #4c5a47;border-radius:999px;background:#4c5a47;color:#f8f5f0;display:inline-flex;align-items:center;gap:12px;font:500 16px Jost,sans-serif;cursor:pointer;transition:background-color 200ms ease,transform 200ms cubic-bezier(0.22,1,0.36,1)}.ds-btn-primary:hover{background:#293027;transform:translateY(-2px)}.ds-btn-primary:focus-visible{outline:2px solid #62735c;outline-offset:4px}"
+    },
+    {
+      "name": "Light Button", "kind": "button", "refersTo": "button-light", "description": "Booking action on deep sage surfaces.",
+      "html": "<button class=\"ds-btn-light\">Book via WhatsApp</button>",
+      "css": ".ds-btn-light{min-height:48px;padding:12px 20px;border:1px solid #f8f5f0;border-radius:999px;background:#f8f5f0;color:#4c5a47;font:500 16px Jost,sans-serif;cursor:pointer;transition:background-color 200ms ease,transform 200ms ease}.ds-btn-light:hover{background:#dce3da;transform:translateY(-2px)}.ds-btn-light:focus-visible{outline:2px solid #f8f5f0;outline-offset:4px}"
+    },
+    {
+      "name": "Dark Field", "kind": "input", "refersTo": "input-dark", "description": "Compact booking form field.",
+      "html": "<label class=\"ds-field-label\">Full name<input class=\"ds-input-dark\" placeholder=\"Your name\" /></label>",
+      "css": ".ds-field-label{display:flex;flex-direction:column;gap:4px;color:#dce3da;font:400 13px Jost,sans-serif}.ds-input-dark{height:43px;padding:8px 12px;border:1px solid rgba(248,245,240,.35);border-radius:8px;background:rgba(248,245,240,.08);color:#f8f5f0;font:400 16px Jost,sans-serif;outline:none}.ds-input-dark::placeholder{color:#dce3da}.ds-input-dark:focus{border-color:#f8f5f0}"
+    },
+    {
+      "name": "Package Filter", "kind": "chip", "refersTo": "package-card", "description": "Selected package type pill.",
+      "html": "<button class=\"ds-chip-active\" aria-pressed=\"true\">Group</button>",
+      "css": ".ds-chip-active{min-height:44px;padding:8px 14px;border:1px solid #4c5a47;border-radius:999px;background:#4c5a47;color:#f8f5f0;font:400 14px Jost,sans-serif;cursor:pointer}.ds-chip-active:focus-visible{outline:2px solid #62735c;outline-offset:4px}"
+    },
+    {
+      "name": "Package Card", "kind": "card", "refersTo": "package-card", "description": "Flat package price summary.",
+      "html": "<article class=\"ds-package-card\"><h3>5 sessions</h3><strong>IDR 1.6M</strong><p>Group classes</p><span>Valid 50 days / Shareable</span></article>",
+      "css": ".ds-package-card{min-height:170px;padding:20px 16px;background:#f8f5f0;border:1px solid transparent;border-radius:16px;display:flex;flex-direction:column;align-items:flex-start;color:#293027;font-family:Jost,sans-serif}.ds-package-card h3{margin:0;font-size:18px;font-weight:400}.ds-package-card strong{margin-top:16px;font-size:24px;font-weight:500}.ds-package-card p{margin:4px 0 0;color:#5b6359;font-size:14px}.ds-package-card span{margin-top:auto;padding-top:16px;color:#5b6359;font-size:12px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Organic Modernism",
+    "overview": "The system combines the studio’s sage identity with real movement photography, rounded architectural frames, and precise Jost typography. It is quiet but filled: content occupies the available frame without decorative overlays, stock imagery, or generic wellness motifs.",
+    "keyCharacteristics": ["Original photography and logo assets.", "One geometric sans-serif voice across every surface.", "Soft asymmetry, tonal fields, and thin boundaries.", "Direct booking actions and compact, factual copy."],
+    "rules": [
+      { "name": "The Two-Field Rule", "body": "Use the established sage family and warm neutral; do not introduce unrelated accent colors.", "section": "colors" },
+      { "name": "The One Voice Rule", "body": "Keep all visitor-facing text in Jost and never add tracked uppercase eyebrow labels.", "section": "typography" }
+    ],
+    "dos": ["Do use original Umalas photography with deliberate crops and responsive local WebP sources.", "Do keep booking visible and class content concise.", "Do reserve media dimensions and keep mobile tap targets at least 44px.", "Do respect reduced motion and animate only short transform/opacity transitions."],
+    "donts": ["Don't add section eyebrows, decorative numbers, long paragraphs, stock photos, or generic botanical decoration.", "Don't pin sections, create parallax overlays, or allow motion to escape its frame.", "Don't add gaps between sections or duplicate the sticky-header offset.", "Don't rely on Vercel’s hosted image optimization quota."]
+  }
+}

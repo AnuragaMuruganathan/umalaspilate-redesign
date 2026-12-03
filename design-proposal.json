@@ -1,0 +1,18 @@
+{
+  "site": "umalaspilates",
+  "industry": "pilates-studio",
+  "style": {
+    "primary": "#12 Organic Modernism",
+    "supporting": ["#60 Typography-First"],
+    "layout": ["#62 Asymmetric Grid", "#66 One-Page Scrolling"],
+    "interaction": ["#71 Micro-interaction-Driven"]
+  },
+  "fonts": ["Jost"],
+  "palette": ["#4C5A47", "#F8F5F0"],
+  "hero": "asymmetric studio portrait framed by a tall soft arch, oversized lowercase Jost headline left, booking action in the first viewport",
+  "sections": ["split hero", "photo and movement principles", "class index with editorial image", "six-day schedule board", "single prices and selectable packages", "instructor portrait switcher", "quiet testimonial carousel", "two-column terms", "map and WhatsApp booking", "compact footer"],
+  "motifs": ["rounded linked curves from the Umalas Pilates symbol"],
+  "components": ["ClassIndex", "ScheduleBoard", "PriceTabs", "InstructorSwitcher", "TestimonialCarousel", "WhatsAppBooking"],
+  "header": "sticky, original logo left, single-page anchors centre, booking right",
+  "footer": "compact sage green with aligned navigation and contact"
+}

@@ -1,0 +1,15 @@
+node_modules/
+.next/
+out/
+qa/
+qa-live/
+audit/
+.vercel/
+.impeccable/review/
+*.log
+.env*
+original-source.html
+asset-contact-sheet.jpg
+public/images/original/
+public/fonts/google-fonts.css
+public/fonts/jost-google.css
